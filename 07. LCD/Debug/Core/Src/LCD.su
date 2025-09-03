@@ -1,0 +1,6 @@
+../Core/Src/LCD.c:15:6:lcd_init	8	static
+../Core/Src/LCD.c:25:6:lcd_cmd	16	static
+../Core/Src/LCD.c:36:6:lcd_print	16	static
+../Core/Src/LCD.c:47:6:lcd_string	16	static
+../Core/Src/LCD.c:56:6:lcd_put_cursor	16	static
+../Core/Src/LCD.c:68:6:lcd_clear	8	static

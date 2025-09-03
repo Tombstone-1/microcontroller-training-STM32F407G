@@ -1,0 +1,9 @@
+../Core/Src/main.c:83:5:main	5
+../Core/Src/main.c:157:6:SystemClock_Config	3
+../Core/Src/main.c:203:13:MX_I2C1_Init	2
+../Core/Src/main.c:237:13:MX_GPIO_Init	1
+../Core/Src/main.c:265:6:MPU_Init	2
+../Core/Src/main.c:300:6:Read_Accel	1
+../Core/Src/main.c:324:6:Read_Gyro	1
+../Core/Src/main.c:348:6:Read_Temps	1
+../Core/Src/main.c:371:6:Error_Handler	1
